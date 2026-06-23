@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NUTS & FRUITS MARKET</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Montserrat',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#faf8f1;
+color:#222;
+}
+
+.container{
+width:90%;
+max-width:1300px;
+margin:auto;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:white;
+box-shadow:0 5px 25px rgba(0,0,0,.08);
+z-index:1000;
+}
+
+.header{
+height:90px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:34px;
+font-weight:800;
+color:#0b8c66;
+}
+
+nav{
+display:flex;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+.phone{
+font-weight:700;
+color:#0b8c66;
+}
+
+.hero{
+padding-top:150px;
+padding-bottom:100px;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.hero h1{
+font-size:72px;
+margin-bottom:30px;
+line-height:1.1;
+}
+
+.hero span{
+color:#0b8c66;
+}
+
+.hero p{
+font-size:20px;
+color:#666;
+margin-bottom:40px;
+}
+
+.btn{
+background:#0b8c66;
+padding:20px 40px;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+display:inline-block;
+}
+
+.hero img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:40px;
+}
+
+.section{
+padding:100px 0;
+}
+
+.title{
+font-size:58px;
+text-align:center;
+margin-bottom:60px;
+}
+
+.catalog{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.card{
+background:white;
+border-radius:35px;
+overflow:hidden;
+box-shadow:0 15px 30px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.content{
+padding:25px;
+}
+
+.content h3{
+margin-bottom:10px;
+}
+
+.price{
+margin-top:15px;
+color:#0b8c66;
+font-size:24px;
+font-weight:800;
+}
+
+.advantages{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.adv{
+background:white;
+padding:40px;
+border-radius:30px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,.07);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:30px;
+}
+
+.contacts{
+background:white;
+padding:50px;
+border-radius:35px;
+box-shadow:0 10px 30px rgba(0,0,0,.07);
+}
+
+.contacts p{
+margin-bottom:18px;
+font-size:18px;
+}
+
+footer{
+background:#0b8c66;
+padding:40px;
+text-align:center;
+color:white;
+margin-top:80px;
+}
+
+@media(max-width:900px){
+
+.hero{
+grid-template-columns:1fr;
+}
+
+.catalog,
+.gallery,
+.advantages{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+.hero h1{
+font-size:46px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<div class="container header">
+
+<div class="logo">
+NUTS & FRUITS
+</div>
+
+<nav>
+
+<a href="#catalog">Каталог</a>
+<a href="#advantages">Преимущества</a>
+<a href="#gallery">Галерея</a>
+<a href="#contacts">Контакты</a>
+
+</nav>
+
+<div class="phone">
+8 (908) 518-27-79
+</div>
+
+</div>
+
+</header>
+
+
+<section class="hero container">
+
+<div>
+
+<h1>
+
+Натуральные
+
+<span>сухофрукты и орехи</span>
+
+премиального качества
+
+</h1>
+
+<p>
+
+Финики, фисташки, манго, курага, кешью, миндаль и многое другое.
+
+</p>
+
+<a href="#catalog" class="btn">
+Смотреть каталог
+</a>
+
+</div>
+
+<div>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Dried_fruits.jpg">
+
+</div>
+
+</section>
+
+
+<section class="section" id="catalog">
+
+<div class="container">
+
+<h2 class="title">
+Популярные товары
+</h2>
+
+<div class="catalog">
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Dates_fruits.jpg">
+
+<div class="content">
+
+<h3>Финики Королевские</h3>
+
+<p>Натуральные сладкие финики.</p>
+
+<div class="price">
+850 ₽
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Pistachios_in_shell.jpg">
+
+<div class="content">
+
+<h3>Фисташки</h3>
+
+<p>Отборные солёные фисташки.</p>
+
+<div class="price">
+1450 ₽
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Dried_mango.jpg">
+
+<div class="content">
+
+<h3>Манго сушёное</h3>
+
+<p>Без сахара и консервантов.</p>
+
+<div class="price">
+1200 ₽
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Mixed_nuts.jpg">
+
+<div class="content">
+
+<h3>Миндаль</h3>
+
+<p>Источник витаминов и энергии.</p>
+
+<div class="price">
+1300 ₽
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/36/Dried_apricots.jpg">
+
+<div class="content">
+
+<h3>Курага</h3>
+
+<p>Сочная натуральная курага.</p>
+
+<div class="price">
+780 ₽
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Mixed_nuts.jpg">
+
+<div class="content">
+
+<h3>Ореховый микс</h3>
+
+<p>Премиальная смесь орехов.</p>
+
+<div class="price">
+1600 ₽
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="advantages">
+
+<div class="container">
+
+<h2 class="title">
+Почему выбирают нас
+</h2>
+
+<div class="advantages">
+
+<div class="adv">
+🌿<br><br>
+Натуральная продукция
+</div>
+
+<div class="adv">
+🚚<br><br>
+Быстрая доставка
+</div>
+
+<div class="adv">
+⭐<br><br>
+Премиальное качество
+</div>
+
+<div class="adv">
+❤️<br><br>
+Польза для здоровья
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="gallery">
+
+<div class="container">
+
+<h2 class="title">
+Галерея
+</h2>
+
+<div class="gallery">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Dried_fruits.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0e/Dates_fruits.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Mixed_nuts.jpg">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Pistachios_in_shell.jpg">
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="section" id="contacts">
+
+<div class="container">
+
+<h2 class="title">
+Контакты
+</h2>
+
+<div class="contacts">
+
+<p><b>ИП Ахмедов Сухроб Муроджонович</b></p>
+
+<p>ИНН: 780253202801</p>
+
+<p>ОГРНИП: 322619600237037</p>
+
+<p>Адрес: Ростов-на-Дону, Будённовский проспект, 12А</p>
+
+<p>Телефон: 8 (908) 518-27-79</p>
+
+<p>График работы: 08:00–19:00</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© 2026 NUTS & FRUITS MARKET
+
+</footer>
+
+</body>
+</html>
